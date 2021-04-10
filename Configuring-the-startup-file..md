@@ -1,6 +1,6 @@
 ## How to use:
 
-This file is used to execute the main autohotkey script and run any commands beforehand, at boot time.
+This file is used to execute the main autohotkey script and run any commands beforehand, at windows startup.
 
 ### Configuration
 

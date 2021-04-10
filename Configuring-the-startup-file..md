@@ -7,13 +7,21 @@ This file is used to execute the main autohotkey script and run any commands bef
 1. Ensure that the startup file exists and is in the correct location at the root of the repository.
 2. Ensure that the configuration file exists and is in the correct location at the root of the repository.
 3. Open the configuration file and tweak the related settings to your needs:
-    - **DelayStartup:** This decides whether to wait for a set period of time before executing the code, useful for slower devices.
+    - **DelayStartup:** This decides whether to wait for a set period of time before executing the code.
     - **DelayAmmount:** This sets the delay ammount in milliseconds, this is especially useful when using the hitlist script.
 4. If you are not using the hitlist script to kill any autostarted programs, remove the following lines of code:
     - `#Include %A_ScriptDir%\Functions\func-Tasker.ahk`
     - `ExecuteHitlist(x)`
 
 ### Startup
+
+To automatically execute the script after boot, we need to follow a few steps:
+
+1. Create a shortcut linked to the script, you may wish to compile the script before this point.
+2. Open the windows run dialog:
+    - Press the following two keys on your keyboard at the same time: `WINDOWS + R`
+    - Type or paste `shell:startup` into the input box and a folder should appear.
+3. Move the shortcut to the windows startup folder.
 
 ## Complete source code:
 

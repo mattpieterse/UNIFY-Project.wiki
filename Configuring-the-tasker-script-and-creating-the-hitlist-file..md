@@ -36,7 +36,7 @@ ExecuteHitlist(Target) {
 
 ---
 
-**Location:** `%root%/Assets/Development/Hitlist.ahk
+**Location:** `%root%/Assets/Development/Hitlist.ahk`
 
 **Maintained:** `2021/04/10`
 

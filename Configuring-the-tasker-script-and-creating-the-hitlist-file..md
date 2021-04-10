@@ -9,6 +9,9 @@
 ### ExecuteHit()
 
 1. In the file you wish to use the function, inject: `#Include %A_ScriptDir%\Functions\func-Tasker.ahk`
+2. Call the function using the example: `ExecuteHit("example_process.exe")`
+
+_It is also possible to instead use the process PID by removing the quotations._
 
 ### ExecuteHitlist()
 

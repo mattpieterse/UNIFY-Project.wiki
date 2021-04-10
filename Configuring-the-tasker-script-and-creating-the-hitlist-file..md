@@ -19,9 +19,13 @@ This function is intented to be used after booting the machine or to kill multip
 
 With some modification, multiple hitlist files can be implemented to serve different purposes.
 
-To safeguard personal information the hitlist file is hidden from github and therefore will not come default, should you wish to use this function, create the file using the example source code provided below.
+To safeguard personal information the hitlist file is hidden from github and therefore will not come by default, should you wish to use this function, create the file using the example source code provided below.
 
 1. In the file you wish to use the function, inject: `#Include %A_ScriptDir%\Functions\func-Tasker.ahk`
+2. Ensure that the hitlist file exists and is in the correct location.
+3. Call the function using the example: `ExecuteHitlist(x)`
+
+The variable 'x' does not affect the code in any way and can be replaced by any ascii character.
 
 ## Complete source code:
 

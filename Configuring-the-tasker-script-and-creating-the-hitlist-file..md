@@ -36,7 +36,7 @@ ExecuteHitlist(Target) {
 
 ---
 
-**Location:** `%root%/Functions/func-Tasker.ahk`
+**Location:** `%root%/Assets/Development/Hitlist.ahk
 
 **Maintained:** `2021/04/10`
 

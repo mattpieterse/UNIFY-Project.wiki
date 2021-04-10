@@ -33,7 +33,13 @@ ExecuteHitlist(Target) {
     Return
 }
 ```
+
 ---
+
+**Location:** `%root%/Functions/func-Tasker.ahk`
+
+**Maintained:** `2021/04/10`
+
 ```
 gge
 egeg

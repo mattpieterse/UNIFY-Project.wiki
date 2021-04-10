@@ -21,7 +21,7 @@ To find the required information, use the following steps:
 2. Locate the process that you wish to kill.
 3. Right click the selected process and go to details.
 4. Make note of, or copy the full executable name including the file extension.
-5. Paste the executable in place of `example_process.exe` in the above example.
+5. Paste the executable in place of `example_process.exe` in the above example, keeping the quotations.
 
 ### ExecuteHitlist()
 

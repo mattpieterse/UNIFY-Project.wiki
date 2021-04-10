@@ -35,7 +35,7 @@ To safeguard personal information the hitlist file is hidden from github and the
 2. Ensure that the hitlist file exists and is in the correct location.
 3. Call the function using the example: `ExecuteHitlist(x)`
 
-The variable 'x' does not affect the code in any way and can be replaced by any ascii character.
+The variable 'x' does not affect the code in any way and can be replaced by any ascii string.
 
 ## Complete source code:
 

@@ -3,6 +3,8 @@
 
 **Location:** `%root%/Functions/func-Tasker.ahk`
 
+**Maintained:** `2021/04/10`
+
 ```
 #NoEnv
 #NoTrayIcon
@@ -31,5 +33,3 @@ ExecuteHitlist(Target) {
     Return
 }
 ```
-
-**Maintained:** `2021/04/10`

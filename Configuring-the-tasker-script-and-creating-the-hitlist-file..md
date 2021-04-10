@@ -3,7 +3,7 @@
 ### Shortcut()
 
 1. In the file you wish to use the function, inject: `#Include %A_ScriptDir%\Functions\func-Tasker.ahk`
-2. Locate `%root%/Assets/Shortcuts/` and paste your file shortcuts, it is recommended to rename them to remove spaces.
+2. Locate `%root%\Assets\Shortcuts\` and paste your file shortcuts, it is recommended to rename them to remove spaces.
 
 ### ExecuteHit()
 
@@ -15,7 +15,7 @@
 
 ## Complete source code:
 
-**Location:** `%root%/Functions/func-Tasker.ahk`
+**Location:** `%root%\Functions\func-Tasker.ahk`
 
 **Maintained:** `2021/04/10`
 
@@ -50,7 +50,7 @@ ExecuteHitlist(Target) {
 
 ---
 
-**Location:** `%root%/Assets/Development/Hitlist.ahk`
+**Location:** `%root%\Assets\Development\Hitlist.ahk`
 
 **Maintained:** `2021/04/10`
 

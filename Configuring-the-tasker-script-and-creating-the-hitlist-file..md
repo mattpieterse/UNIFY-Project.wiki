@@ -2,9 +2,15 @@
 
 ### Shortcut()
 
+1. In the file you wish to use the function, inject: `#Include %A_ScriptDir%\Functions\func-Tasker.ahk`
+
 ### ExecuteHit()
 
+1. In the file you wish to use the function, inject: `#Include %A_ScriptDir%\Functions\func-Tasker.ahk`
+
 ### ExecuteHitlist()
+
+1. In the file you wish to use the function, inject: `#Include %A_ScriptDir%\Functions\func-Tasker.ahk`
 
 ## Complete source code:
 

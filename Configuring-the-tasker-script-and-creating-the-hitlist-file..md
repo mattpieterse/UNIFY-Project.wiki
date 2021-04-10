@@ -12,6 +12,10 @@
 
 ### ExecuteHitlist()
 
+This function is intented to be used after booting the machine or to kill multiple processes at once.
+
+To safeguard personal information the hitlist file is hidden from github and therefore will not come default, should you wish to use this function, create the file using the example source code provided below.
+
 1. In the file you wish to use the function, inject: `#Include %A_ScriptDir%\Functions\func-Tasker.ahk`
 
 ## Complete source code:

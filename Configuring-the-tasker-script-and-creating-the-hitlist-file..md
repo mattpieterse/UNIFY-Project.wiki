@@ -1,7 +1,7 @@
 
 ## Complete source code:
 
-**Location:** ```%root%/Functions/func-Tasker.ahk```
+**Location:** `%root%/Functions/func-Tasker.ahk`
 
 ```
 #NoEnv
@@ -32,4 +32,4 @@ ExecuteHitlist(Target) {
 }
 ```
 
-_Last maintained 10/04/2021_
+**Maintained:** `2021/04/10`

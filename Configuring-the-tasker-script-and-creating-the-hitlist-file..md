@@ -41,7 +41,22 @@ ExecuteHitlist(Target) {
 **Maintained:** `2021/04/10`
 
 ```
-gge
-egeg
-egesg
+#NoEnv
+#NoTrayIcon
+#SingleInstance, Force
+
+SetWorkingDir %A_ScriptDir%
+
+Process, Close, CCLibrary.exe
+Process, Close, CCXProcess.exe
+Process, Close, AdobeIPCBroker.exe
+Process, Close, CoreSync.exe
+Process, Close, AdobeUpdateService.exe
+Process, Close, Adobe Desktop Service.exe
+Process, Close, Creative Cloud Helper.exe
+Process, Close, XD.exe
+Process, Close, YourPhone.exe
+Process, Close, YourPhoneServer.exe
+Process, Close, EpicGamesLauncher.exe
+ExitApp
 ```

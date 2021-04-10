@@ -1,5 +1,20 @@
 ## How to use:
 
+This file is used to execute the main autohotkey script and run any commands beforehand.
+
+### Configuration
+
+1. Ensure that the startup file exists and is in the correct location at the root of the repository.
+2. Ensure that the configuration file exists and is in the correct location at the root of the repository.
+3. Open the configuration file and tweak the related settings to your needs:
+    - **DelayStartup:** This decides whether to wait for a set period of time before executing the code, useful for slower devices.
+    - **DelayAmmount:** This sets the delay ammount in milliseconds, this is especially useful when using the hitlist script.
+4. If you are not using the hitlist script to kill any autostarted programs, remove the following lines of code:
+    - `#Include %A_ScriptDir%\Functions\func-Tasker.ahk`
+    - `ExecuteHitlist(x)`
+
+### Startup
+
 ## Complete source code:
 
 **Location:** `%root%\startup.ahk`

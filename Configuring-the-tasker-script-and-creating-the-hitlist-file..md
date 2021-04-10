@@ -4,6 +4,7 @@
 
 1. In the file you wish to use the function, inject: `#Include %A_ScriptDir%\Functions\func-Tasker.ahk`
 2. Locate the shortcuts folder and paste your file shortcuts, rename them to remove any spaces.
+3. Call the function using the example: `Shortcut("example_shortcut.lnk")`
 
 ### ExecuteHit()
 

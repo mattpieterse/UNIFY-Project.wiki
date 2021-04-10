@@ -21,7 +21,7 @@ To automatically execute the script after boot, we need to follow a few steps:
 2. Open the windows run dialog:
     - Press the following two keys on your keyboard at the same time: `WINDOWS + R`
     - Type or paste `shell:startup` into the input box and a folder should appear.
-3. Move the shortcut to the windows startup folder.
+3. Move the shortcut to the windows startup folder that was opened.
 
 ## Complete source code:
 

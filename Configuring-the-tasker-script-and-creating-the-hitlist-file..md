@@ -13,6 +13,12 @@
 
 It is also possible to instead use the process PID by removing the quotations.
 
+To find the required information, use the following steps.
+
+1. Open the windows task manager through the search bar, or alternatively:
+  * Press the following keys on your keyboard at the same time to open the run dialog: `WINDOWS + R`
+  * Type or paste `taskmgr.exe` into the input box.
+
 ### ExecuteHitlist()
 
 This function is intented to be used after booting the machine or to kill multiple processes at once.

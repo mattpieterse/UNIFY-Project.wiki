@@ -13,6 +13,12 @@ This file is used to execute the main autohotkey script and run any commands bef
     - `#Include %A_ScriptDir%\Functions\func-Tasker.ahk`
     - `ExecuteHitlist(x)`
 
+### Modification
+
+This section is reserved for people that are experienced in the autohotkey scripting language.
+
+To include custom code or function execution, place your commands after the second if-statement, within the first else-statement. Code placed here will be affected by the delay if it is set to true and will be terminated when the script closes at the end of the statement.
+
 ### Startup
 
 To automatically execute the script after boot, we need to follow a few steps:

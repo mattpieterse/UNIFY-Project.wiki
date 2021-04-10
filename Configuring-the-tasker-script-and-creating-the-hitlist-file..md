@@ -16,8 +16,8 @@ It is also possible to instead use the process PID by removing the quotations.
 To find the required information, use the following steps.
 
 1. Open the windows task manager through the search bar, or alternatively:
-  1. Press the following keys on your keyboard at the same time to open the run dialog: `WINDOWS + R`
-  2. Type or paste `taskmgr.exe` into the input box.
+  - Press the following keys on your keyboard at the same time to open the run dialog: `WINDOWS + R`
+  - Type or paste `taskmgr.exe` into the input box.
 2. Locate the process that you wish to kill.
 
 ### ExecuteHitlist()

@@ -1,3 +1,10 @@
+## How to use:
+
+### Shortcut()
+
+### ExecuteHit()
+
+### ExecuteHitlist()
 
 ## Complete source code:
 

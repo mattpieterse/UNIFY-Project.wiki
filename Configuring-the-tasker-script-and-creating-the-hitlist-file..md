@@ -34,7 +34,11 @@ The functon can be set to attempt the hit multiple times with a set delay betwee
 2. Decide whether to attempt the hitlist multiple times to ensure completion.
 3. input the wait time in milliseconds between each attempt.
 
-At the end it should look like this example: `ExecuteHitlist("file_target.ahk", 5, 5000)`
+At the end it should look like the following example: 
+``` AutoHotkey
+ExecuteHitlist(, 5, 5000)                  ; Defaults to the original hitlist file.
+ExecuteHitlist("file_target.ahk", 5, 5000) ; Five attempts with a delay of 5000ms.
+```
 
 To safeguard personal information the hitlist file is hidden from github and therefore will not come by default, should you wish to use this function, create the file using the example source code provided below.
 
@@ -50,7 +54,7 @@ The variable 'x' does not affect the code in any way and can be replaced by any 
 
 **Maintained:** `2021/17/10`
 
-```
+``` AutoHotkey
 #NoEnv
 #NoTrayIcon
 #SingleInstance, Force
@@ -93,7 +97,7 @@ ExecuteHitlist(Target, Attempts, Delay) {
 
 **Maintained:** `2021/04/10`
 
-```
+``` AutoHotkey
 #NoEnv
 #NoTrayIcon
 #SingleInstance, Force

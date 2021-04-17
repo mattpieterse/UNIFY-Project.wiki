@@ -32,7 +32,7 @@ With some modification, multiple hitlist files can be implemented to serve diffe
 The functon can be set to attempt the hit multiple times with a set delay between attempts.
 1. Input the target file, to use the default hitlist file, pass an empty string or variable such as x.
 2. Decide whether to attempt the hitlist multiple times to ensure completion.
-3. input the wait time in milliseconds between each attempt.
+3. Input the wait time in milliseconds between each attempt.
 
 At the end it should look like the following example: 
 ``` AutoHotkey

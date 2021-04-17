@@ -36,7 +36,7 @@ The functon can be set to attempt the hit multiple times with a set delay betwee
 
 At the end it should look like the following example: 
 ``` AutoHotkey
-ExecuteHitlist(, 5, 5000)                  ; Defaults to the original hitlist file.
+ExecuteHitlist(x)                          ; Defaults to the original hitlist file with only one attempt (no delay).
 ExecuteHitlist("file_target.ahk", 5, 5000) ; Five attempts with a delay of 5000ms.
 ```
 

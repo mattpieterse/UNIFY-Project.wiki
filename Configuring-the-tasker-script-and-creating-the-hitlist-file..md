@@ -29,9 +29,12 @@ This function is intented to be used after booting the machine or to kill multip
 
 With some modification, multiple hitlist files can be implemented to serve different purposes. To do this, create your hitlist files using the example below and give them different names, remember to use the correct filetype extension. It is recommended to use an incremental naming scheme (ex: hitlist_01; hitlist_02), but do not rename the original as this is the default file when arguments are not parsed to the function.
 
-The functon can be set to attempt the hit multiple times with a set delay between attempts for example: `ExecuteHitlist(,5,50)`
+The functon can be set to attempt the hit multiple times with a set delay between attempts.
+1. Input the target file, to use the default hitlist file, pass an empty string or variable such as x.
+2. Decide whether to attempt the hitlist multiple times to ensure completion.
+3. input the wait time in milliseconds between each attempt.
 
-The first argument has been left empty, the default hitlist file will be executed for five attempts, there will be a ait time of 50 milliseconds between each attempt.
+At the end it should look like this example: `ExecuteHitlist("file_target.ahk", 5, 5000)`
 
 To safeguard personal information the hitlist file is hidden from github and therefore will not come by default, should you wish to use this function, create the file using the example source code provided below.
 

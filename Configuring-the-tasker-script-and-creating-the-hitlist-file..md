@@ -41,7 +41,7 @@ The variable 'x' does not affect the code in any way and can be replaced by any 
 
 **Location:** `%root%\Functions\func-Tasker.ahk`
 
-**Maintained:** `2021/04/10`
+**Maintained:** `2021/17/10`
 
 ```
 #NoEnv
@@ -60,14 +60,22 @@ ExecuteHit(Target) {
     Return
 } ; Can also target process PID. (standard syntax 'process_name.exe')
 
-ExecuteHitlist(Target) {
-  ; The file that is executed will not be included in the repository, please create the file yourself or use the commented code as an example.
-  ; If you decide to keep the code local to this file opposed to creating another file, remove the run command line and do not use 'ExitApp'.
-  ; ---
-  ; Process, Close, process_name1.exe
-  ; Process, Close, process_name2.exe
-  ; ExitApp
-    Run %A_ScriptDir%\Assets\Development\Hitlist.ahk
+ExecuteHitlist(Target, Attempts, Delay) {
+    Recurrance = 0
+    if (Attempts = "") {
+        Attempts = 1
+    }
+    while (Recurrance < Attempts) {
+        Recurrance++
+        Sleep Delay
+        if (Target = "") {
+            Run %A_ScriptDir%\Assets\Development\Hitlist.ahk
+            Return
+         } else {
+            Run %A_ScriptDir%\Assets\Development\%Target%
+            Return
+        } ; Include the filetype extension.
+    }
     Return
 }
 ```

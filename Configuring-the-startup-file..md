@@ -17,7 +17,7 @@ This file is used to execute the main autohotkey script and run any commands bef
 
 This section is reserved for people that are experienced in the autohotkey scripting language.
 
-To include custom code or function execution, place your commands after the second if-statement, above the run command. Code placed here will be affected by the wait command if `DelayStartup=true` and will be terminated when the script closes at the end of the statement, unless the exit parameter is removed. (not recommended)
+To include custom code or function execution, place your commands after the second if-statement, above the run command. Code placed here will be affected by the wait command if `DelayStartup=true` and will be terminated when the script closes at the end of the statement, unless the exit parameter is removed. _(not recommended)_
 
 ### Startup
 

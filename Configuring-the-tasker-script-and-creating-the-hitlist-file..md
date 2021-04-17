@@ -27,7 +27,7 @@ To find the required information, use the following steps:
 
 This function is intented to be used after booting the machine or to kill multiple processes at once.
 
-With some modification, multiple hitlist files can be implemented to serve different purposes.
+With some modification, multiple hitlist files can be implemented to serve different purposes. To do this, create your hitlist files using the example below and give them different names, remember to use the correct filetype extension. It is recommended to use an incremental naming scheme (ex: hitlist_01; hitlist_02), but do not rename the original as this is the default file when arguments are not parsed to the function.
 
 To safeguard personal information the hitlist file is hidden from github and therefore will not come by default, should you wish to use this function, create the file using the example source code provided below.
 

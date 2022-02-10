@@ -8,16 +8,13 @@ This file is used to execute the main autohotkey script and run any commands bef
 2. Ensure that the configuration file exists and is in the correct location at the root of the repository.
 3. Open the configuration file and tweak the related settings to your needs:
     - **DelayStartup:** This decides whether to wait for a set period of time before executing the code.
-    - **DelayAmmount:** This sets the delay ammount in milliseconds, this is especially useful when using the hitlist script.
-4. If you are not using the hitlist script to kill any autostarted programs, remove the following lines of code:
-    - `#Include %A_ScriptDir%\Functions\func-Tasker.ahk`
-    - `ExecuteHitlist(x)`
+    - **DelayAmmount:** This sets the delay amount in milliseconds, this is especially useful when using the hitlist script.
 
 ### Modification
 
 This section is reserved for people that are experienced in the autohotkey scripting language.
 
-To include custom code or function execution, place your commands after the second if-statement, above the run command. Code placed here will be affected by the wait command if `DelayStartup=true` and will be terminated when the script closes at the end of the statement, unless the exit parameter is removed. _(not recommended)_
+To include custom code or function execution, place your commands after the second if-statement, above the run command. Code placed here will be affected by the wait command if `DelayStartup=true` and will be terminated when the script closes at the end of the statement unless the exit parameter is removed. _(not recommended)_
 
 ### Startup
 
@@ -27,15 +24,15 @@ To automatically execute the script after boot, we need to follow a few steps:
 2. Open the windows run dialog:
     - Press the following two keys on your keyboard at the same time: `WINDOWS + R`
     - Type or paste `shell:startup` into the input box and a folder should appear.
-3. Move the shortcut to the windows startup folder that was opened.
+3. Copy the shortcut file to the windows startup folder that was opened.
 
 ## Complete source code:
 
 **Location:** `%root%\startup.ahk`
 
-**Maintained:** `2021/04/10`
+**Maintained:** `2022/02/10`
 
-```
+``` autohotkey
 #NoEnv
 #NoTrayIcon
 #SingleInstance, Force
@@ -46,16 +43,51 @@ SetWorkingDir %A_ScriptDir%
 
 IniFile := A_ScriptDir . "\config.ini"
 
+IniRead, I_Active, % IniFile, Settings, DelayStartup    ; Interprets values to variable.
+IniRead, I_Delay, % IniFile, Settings, DelayAmmount     ; Interprets values to variable.
+I_Delay := I_Delay > 1200000 ? 1200000 : I_Delay        ; Ternary operation to cap the delay.
+
 if !(FileExist(IniFile)) {
-    MsgBox, 262160, Unexpected Error, The configuration file could not be found.`n`n"%A_ScriptDir%\config.ini"
+    SoundPlay *64
+    MsgBox, 262160
+        , Configuration Error
+        , The configuration file could not be found. `n "%A_ScriptDir%\config.ini"
     ExitApp
+} if (A_AhkVersion < "1.1.33.10") {
+; This dialog was built using the magicbox script in the development tools folder.
+; https://sourceforge.net/projects/magicbox-factory/
+    SoundPlay *64
+    OnMessage(0x44, "OnMsgBox")
+    MsgBox, 0x21
+        , Update Notice (%A_AhkVersion%)
+        , The current version of autohotkey is outdated - please update to the latest version or some scripts may not work.
+    OnMessage(0x44, "")
+    IfMsgBox OK, {
+        Run https://www.autohotkey.com/
+        ExitApp
+    } else IfMsgBox Cancel, {
+        Initialize()
+    }
+    OnMsgBox() { 
+    ; Configure the dialog button text.
+        DetectHiddenWindows, On
+        Process, Exist
+        If (WinExist("ahk_class #32770 ahk_pid " . ErrorLevel)) {
+            ControlSetText Button1, UPDATE
+            ControlSetText Button2, Ignore
+        }
+    }
 } else {
-    IniRead, I_Active, % IniFile, Settings, DelayStartup
-    IniRead, I_Delay, % IniFile, Settings, DelayAmmount
-    if (I_Active == "true")
+    Initialize()
+}
+
+Initialize() {
+    if (I_Active = "true") {
         Sleep I_Delay
-    ExecuteHitlist(x)
-    Run %A_ScriptDir%\masterfile.ahk
+    }
+    Run, %A_ScriptDir%\masterfile.ahk
+    IfExist, %A_ScriptDir%\Development\Hitlist.ahk
+        ExecuteHitlist(x)
     ExitApp
 }
 ```

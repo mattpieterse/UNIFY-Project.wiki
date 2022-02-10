@@ -52,7 +52,7 @@ The variable 'x' does not affect the code in any way and can be replaced by any 
 
 **Location:** `%root%\Functions\func-Tasker.ahk`
 
-**Maintained:** `2021/17/10`
+**Maintained:** `2022/02/10`
 
 ``` AutoHotkey
 Shortcut(Target) {

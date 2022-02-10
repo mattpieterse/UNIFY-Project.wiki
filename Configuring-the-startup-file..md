@@ -32,7 +32,7 @@ To automatically execute the script after boot, we need to follow a few steps:
 
 **Maintained:** `2022/02/10`
 
-``` autohotkey
+``` AutoHotkey
 #NoEnv
 #NoTrayIcon
 #SingleInstance, Force

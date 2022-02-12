@@ -165,6 +165,7 @@ Process, Close, XD.exe
 Process, Close, YourPhone.exe
 Process, Close, YourPhoneServer.exe
 Process, Close, EpicGamesLauncher.exe
+
 ExitApp
 ```
 
